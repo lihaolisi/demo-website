@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>报告查询 – 惠州启旭质量认证服务有限公司</title>
+  <meta name="description" content="输入报告编号和页面验证码，核对由惠州启旭出具的检测报告信息。">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a class="topbar-home" href="index.html">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        欢迎了解惠州启旭质量认证服务有限公司
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primary-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" width="60" height="60" alt="惠州启旭质量认证服务有限公司">
+        <div class="brand-text">
+          <strong>惠州启旭质量认证服务有限公司</strong>
+          <span>第三方检测、检验、认证咨询与合规技术服务</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="nav-bar">
+      <div class="container">
+        <nav id="primary-menu" class="main-nav" aria-label="主导航">
+          <a href="#">首页</a>
+          <a href="#about">关于我们</a>
+          <a href="#process">服务流程</a>
+          <a href="#advantage">服务优势</a>
+          <a class="active" href="index.html" aria-current="page">报告查询</a>
+          <a href="#contact">联系我们</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>报告查询</h1>
+      <p>输入报告编号和页面验证码，核对报告信息。</p>
+    </div>
+  </section>
+
+  <div class="breadcrumb-bar">
+    <div class="container breadcrumb-inner">
+      <div class="breadcrumb">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        当前位置：
+        <a href="index.html">首页</a>
+        <span> &gt; </span>
+        <span>报告查询</span>
+      </div>
+      <form class="site-search" role="search" action="#" method="get">
+        <input type="search" name="s" placeholder="搜索内容…" aria-label="搜索内容">
+        <button type="submit" aria-label="搜索">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="query-card">
+        <form id="report-form" novalidate>
+          <div class="form-group">
+            <label for="report-number">报告编号</label>
+            <input id="report-number" name="certificate_id" type="text" placeholder="请输入报告编号" autocomplete="off" maxlength="128">
+            <p class="field-error" id="report-number-error" hidden>请输入报告编号</p>
+          </div>
+
+          <div class="form-group">
+            <label for="captcha-input">验证码</label>
+            <div class="captcha-row">
+              <input id="captcha-input" name="verification_code" type="text" placeholder="请输入验证码" autocomplete="off" maxlength="4" inputmode="numeric">
+              <button type="button" class="captcha-box" id="captcha-refresh" title="点击更换验证码" aria-label="点击更换验证码">
+                <img id="captcha-img" width="120" height="40" alt="验证码">
+              </button>
+            </div>
+            <p class="field-error" id="captcha-error" hidden>请输入验证码</p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="submit-btn" id="submit-btn">查询报告</button>
+          </div>
+        </form>
+
+        <section class="result-block" id="query-result" aria-live="polite">
+          <h2>查询结果</h2>
+          <div id="query-result-content"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <p>&copy; 2026 惠州启旭质量认证服务有限公司 版权所有</p>
+    </div>
+  </footer>
+
+  <div class="nav-overlay" id="nav-overlay" hidden></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

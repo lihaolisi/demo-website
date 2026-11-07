@@ -1007,9 +1007,9 @@ a.biz-item { color: inherit; }
 .sign-seal {
   position: absolute;
   left: 50%;
-  top: -18px;
+  top: -28px;
   transform: translateX(-50%);
-  width: 148px;
+  width: 160px;
   height: auto;
   z-index: 1;
   pointer-events: none;
