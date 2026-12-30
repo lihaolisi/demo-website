@@ -7,6 +7,13 @@
       testModel: "ZNDCS-480-1000-Y-2、ZNDCS-400-1000-Y-2",
       issueDate: "2026-10-26",
     },
+    HQC2026TYXU010874:{
+      number: "HQC2026TYXU010874",
+      applicant: "山东智能工业装备有限公司",
+      productName: "一体式直流充电桩",
+      testModel: "ZNDCS-480-1000-Y-2-S",
+      issueDate: "2026-12-03",
+    }
   };
 
   function normalizeReportNumber(value) {
